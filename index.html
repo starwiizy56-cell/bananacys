@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>BananaCys - Pisang Crispy Lumer</title>
 
 <style>
@@ -12,17 +11,18 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
 }
 
 body {
-    background: #fff8ed;
-    color: #4b2c19;
+    background: #fff8ec;
+    color: #593219;
 }
 
 header {
-    background: #653514;
+    background: #713b18;
     color: white;
-    padding: 20px 7%;
+    padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -32,51 +32,118 @@ header {
 .logo {
     font-size: 27px;
     font-weight: bold;
-    color: #ffda75;
+    color: #ffd477;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 8px;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffd477;
 }
 
 .hero {
-    text-align: center;
-    padding: 85px 20px;
-    background: linear-gradient(135deg,#ffe2a3,#fff2d5);
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    flex-wrap: wrap;
+    background: linear-gradient(120deg,#fff0cf,#f9dba8);
 }
 
-.hero h1 {
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-text h1 {
     font-size: 45px;
-    color: #713b16;
+    color: #713b18;
+    margin-bottom: 15px;
 }
 
-.hero p {
-    margin: 15px 0 25px;
-    font-size: 18px;
+.hero-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 400px;
+    max-width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px #0002;
 }
 
 .btn {
-    background: #713b16;
-    color: white;
-    border: none;
-    padding: 13px 25px;
-    border-radius: 25px;
-    cursor: pointer;
-    text-decoration: none;
     display: inline-block;
+    background: #a65d24;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #713b18;
 }
 
 section {
-    padding: 60px 7%;
+    padding: 65px 8%;
 }
 
-.title {
+.judul {
     text-align: center;
-    color: #713b16;
-    font-size: 30px;
+    font-size: 32px;
     margin-bottom: 35px;
+    color: #713b18;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 15px #0001;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #713b18;
+    font-size: 20px;
+}
+
+.harga {
+    color: #b56825;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.topping {
+    background: #f7e4c5;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    line-height: 2.2;
 }
 
 .gallery {
@@ -87,119 +154,53 @@ section {
 
 .gallery img {
     width: 100%;
-    height: 280px;
+    height: 270px;
     object-fit: cover;
     border-radius: 18px;
-    box-shadow: 0 4px 12px #0002;
+    box-shadow: 0 5px 15px #0002;
 }
 
-.menu {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 20px;
-}
-
-.card {
-    background: white;
-    border-radius: 15px;
-    padding: 20px;
-    box-shadow: 0 4px 12px #0002;
-}
-
-.card h3 {
-    color: #713b16;
-    margin-bottom: 10px;
-}
-
-.price {
-    color: #b45b19;
-    font-weight: bold;
-    margin: 12px 0;
-}
-
-.card select,
-.card input {
-    width: 100%;
-    padding: 10px;
-    margin-top: 8px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-}
-
-.card button {
-    width: 100%;
-    margin-top: 12px;
+.about {
+    background: #f6e4ca;
+    text-align: center;
+    line-height: 2;
+    border-radius: 20px;
 }
 
 .order {
-    background: #ffe9bc;
-}
-
-.cart {
-    background: white;
-    max-width: 700px;
-    margin: auto;
-    padding: 25px;
-    border-radius: 18px;
-    box-shadow: 0 4px 12px #0002;
-}
-
-.cart-item {
-    border-bottom: 1px solid #ddd;
-    padding: 12px 0;
-}
-
-.cart-item button {
-    background: #a33;
-    color: white;
-    border: none;
-    padding: 5px 10px;
-    border-radius: 5px;
-    cursor: pointer;
-    margin-top: 5px;
-}
-
-.total {
-    font-size: 22px;
-    font-weight: bold;
-    margin: 20px 0;
-    color: #713b16;
-}
-
-.cart input {
-    width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-}
-
-.social {
     text-align: center;
-    background: #713b16;
+    background: #713b18;
     color: white;
 }
 
-.social a {
-    color: #ffda75;
-    font-weight: bold;
-    text-decoration: none;
+.order h2 {
+    color: #ffd477;
+    margin-bottom: 15px;
+}
+
+.order p {
+    margin-bottom: 25px;
 }
 
 footer {
-    background: #40220e;
+    background: #422310;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 22px;
 }
 
 @media(max-width:600px) {
     header {
         justify-content: center;
-        gap: 12px;
+        gap: 15px;
     }
 
-    .hero h1 {
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero-text h1 {
         font-size: 34px;
     }
 }
@@ -213,308 +214,154 @@ footer {
 
     <nav>
         <a href="#home">Home</a>
-        <a href="#galeri">Galeri</a>
         <a href="#menu">Menu</a>
-        <a href="#order">Keranjang</a>
+        <a href="#topping">Topping</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Pesan</a>
     </nav>
 </header>
 
 <section class="hero" id="home">
-    <h1>BananaCys 🍌</h1>
-    <p>Pisang Crispy Lumer<br>
-    Renyah di luar, lumer di dalam!</p>
 
-    <a href="#menu" class="btn">Pesan Sekarang</a>
-</section>
+    <div class="hero-text">
+        <h1>Pisang Crispy Lumer</h1>
 
-<section id="galeri">
-    <h2 class="title">Galeri Produk Kami</h2>
+        <p>
+        Nikmati kelezatan pisang crispy dengan berbagai
+        pilihan rasa dan topping yang menggugah selera.
+        Renyah di luar, lembut dan lumer di dalam!
+        </p>
 
-    <div class="gallery">
-
-        <img src="Screenshot%202026-12-04%20085728.png"
-        alt="Menu BananaCys">
-
-        <img src="Screenshot%202026-12-03%20180858.png"
-        alt="Pisang Crispy BananaCys">
-
-        <img src="Screenshot%202026-12-03%20180916.png"
-        alt="Pisang Matcha BananaCys">
-
+        <a href="#menu" class="btn">Lihat Menu</a>
     </div>
+
+    <img src="Screenshot%202026-12-03%20180916.png"
+    alt="Pisang Crispy BananaCys">
+
 </section>
 
 <section id="menu">
-    <h2 class="title">Menu Pisang Crispy Lumer</h2>
 
-    <div class="menu" id="menuContainer"></div>
-</section>
+    <h2 class="judul">🍌 Menu BananaCys</h2>
 
-<section class="order" id="order">
-    <h2 class="title">Keranjang Belanja 🛒</h2>
+    <div class="menu-container">
 
-    <div class="cart">
-
-        <div id="cartItems">
-            Keranjang masih kosong.
+        <div class="card">
+            <h3>Pisang Cokelat</h3>
+            <p>Rasa cokelat yang manis dan lezat.</p>
+            <div class="harga">Rp10.000 - Rp15.000</div>
         </div>
 
-        <div class="total">
-            Total: <span id="total">Rp0</span>
+        <div class="card">
+            <h3>Pisang Tiramisu</h3>
+            <p>Perpaduan rasa tiramisu yang nikmat.</p>
+            <div class="harga">Rp10.000 - Rp15.000</div>
         </div>
 
-        <h3>Data Pemesanan</h3>
+        <div class="card">
+            <h3>Pisang Matcha</h3>
+            <p>Rasa matcha yang khas dan creamy.</p>
+            <div class="harga">Rp10.000 - Rp15.000</div>
+        </div>
 
-        <input type="text" id="nama"
-        placeholder="Nama pelanggan">
+        <div class="card">
+            <h3>Pisang Strawberry</h3>
+            <p>Manis dengan sensasi strawberry.</p>
+            <div class="harga">Rp10.000 - Rp15.000</div>
+        </div>
 
-        <input type="text" id="alamat"
-        placeholder="Alamat pengiriman / pengambilan">
+        <div class="card">
+            <h3>Pisang Vanilla</h3>
+            <p>Rasa vanilla yang lembut dan harum.</p>
+            <div class="harga">Rp10.000 - Rp15.000</div>
+        </div>
 
-        <button class="btn" style="width:100%"
-        onclick="checkout()">
-        Pesan Melalui WhatsApp
-        </button>
+        <div class="card">
+            <h3>Pisang Taro</h3>
+            <p>Rasa taro yang unik dan nikmat.</p>
+            <div class="harga">Rp10.000 - Rp15.000</div>
+        </div>
+
+        <div class="card">
+            <h3>Mix 2 Rasa</h3>
+            <p>Kombinasi dua rasa favorit.</p>
+            <div class="harga">Rp12.000 - Rp16.000</div>
+        </div>
 
     </div>
+
 </section>
 
-<section class="social">
-    <h2>Ikuti Instagram BananaCys!</h2>
-    <br>
-    <a href="https://instagram.com/bananacys_"
-    target="_blank">
-    📸 @bananacys_
+<section id="topping">
+
+    <h2 class="judul">✨ Pilihan Topping</h2>
+
+    <div class="topping">
+        <h3>Tambahkan Topping Favoritmu!</h3>
+        <p>🍪 Oreo : Rp2.000</p>
+        <p>🧀 Keju : Rp2.000</p>
+        <p>🍫 Milo : Rp2.000</p>
+        <p>🍩 Choco Chips : Rp2.000</p>
+        <p>❤️ Mix 2 Topping : Rp4.000</p>
+    </div>
+
+</section>
+
+<section id="galeri">
+
+    <h2 class="judul">📸 Galeri Produk Kami</h2>
+
+    <div class="gallery">
+
+        <img src="Screenshot%202026-12-03%20180858.png"
+        alt="Menu Pisang Crispy">
+
+        <img src="Screenshot%202026-12-03%20180916.png"
+        alt="Pisang Crispy Keju">
+
+        <img src="Screenshot%202026-12-04%20085728.png"
+        alt="Pisang Crispy Matcha">
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="about">
+        <h2>Kenapa Memilih BananaCys?</h2>
+
+        <p>
+        ✔ Menggunakan bahan pilihan<br>
+        ✔ Memiliki banyak varian rasa<br>
+        ✔ Topping yang beragam<br>
+        ✔ Harga ramah di kantong<br>
+        ✔ Cocok untuk teman santai dan berkumpul
+        </p>
+    </div>
+
+</section>
+
+<section class="order" id="kontak">
+
+    <h2>Yuk, Pesan BananaCys!</h2>
+
+    <p>
+    Jangan lewatkan kelezatan Pisang Crispy Lumer kami.
+    Pilih rasa favoritmu sekarang!
+    </p>
+
+    <a href="https://wa.me/62NOMORWHATSAPP"
+    class="btn">
+    Pesan Sekarang
     </a>
+
 </section>
 
 <footer>
-    <p>© 2026 BananaCys</p>
-    <p>Pisang Crispy Lumer - Manisnya Bikin Nagih!</p>
+    <p>© 2026 BananaCys | Pisang Crispy Lumer</p>
+    <p>Terima kasih telah mengunjungi website kami ❤️</p>
 </footer>
-
-<script>
-
-const produk = [
-    {nama:"Pisang Cokelat",min:10000,max:15000},
-    {nama:"Pisang Tiramisu",min:10000,max:15000},
-    {nama:"Pisang Matcha",min:10000,max:15000},
-    {nama:"Pisang Strawberry",min:10000,max:15000},
-    {nama:"Pisang Vanilla",min:10000,max:15000},
-    {nama:"Pisang Taro",min:10000,max:15000},
-    {nama:"Mix 2 Rasa",min:12000,max:16000}
-];
-
-const topping = [
-    {nama:"Oreo",harga:2000},
-    {nama:"Keju",harga:2000},
-    {nama:"Milo",harga:2000},
-    {nama:"Choco Chips",harga:2000},
-    {nama:"Mix 2 Rasa",harga:4000}
-];
-
-let keranjang = [];
-
-function rupiah(angka) {
-    return "Rp" + angka.toLocaleString("id-ID");
-}
-
-const container = document.getElementById("menuContainer");
-
-produk.forEach((p,i) => {
-
-    let pilihanTopping = topping.map((t,j) => `
-        <label style="display:block;margin:7px 0">
-        <input type="checkbox" id="t${i}_${j}"
-        style="width:auto">
-        ${t.nama} (+${rupiah(t.harga)})
-        </label>
-    `).join("");
-
-    container.innerHTML += `
-    <div class="card">
-
-        <h3>${p.nama}</h3>
-
-        <p class="price">
-        ${rupiah(p.min)} - ${rupiah(p.max)}
-        </p>
-
-        <label>Ukuran / Harga</label>
-
-        <select id="harga${i}">
-            <option value="${p.min}">
-            Harga ${rupiah(p.min)}
-            </option>
-            <option value="${p.max}">
-            Harga ${rupiah(p.max)}
-            </option>
-        </select>
-
-        <br><br>
-
-        <label>Jumlah</label>
-
-        <input type="number" id="jumlah${i}"
-        value="1" min="1">
-
-        <br><br>
-
-        <b>Pilih Topping:</b>
-
-        ${pilihanTopping}
-
-        <button class="btn"
-        onclick="tambah(${i})">
-        + Tambahkan ke Keranjang
-        </button>
-
-    </div>
-    `;
-
-});
-
-function tambah(i) {
-
-    let harga = Number(
-        document.getElementById("harga"+i).value
-    );
-
-    let jumlah = Number(
-        document.getElementById("jumlah"+i).value
-    );
-
-    if (!Number.isInteger(jumlah) || jumlah < 1) {
-        alert("Jumlah pesanan minimal 1.");
-        return;
-    }
-
-    let pilihan = [];
-
-    topping.forEach((t,j) => {
-        let cek = document.getElementById(`t${i}_${j}`);
-
-        if(cek.checked) {
-            pilihan.push(t);
-            cek.checked = false;
-        }
-    });
-
-    let tambahan = pilihan.reduce(
-        (sum,t) => sum+t.harga,0
-    );
-
-    keranjang.push({
-        nama:produk[i].nama,
-        harga:harga,
-        jumlah:jumlah,
-        topping:pilihan.map(t=>t.nama),
-        tambahan:tambahan
-    });
-
-    tampilkanKeranjang();
-
-    document.getElementById("order").scrollIntoView({
-        behavior:"smooth"
-    });
-}
-
-function tampilkanKeranjang() {
-
-    let box = document.getElementById("cartItems");
-
-    box.innerHTML = "";
-
-    if(keranjang.length===0) {
-        box.innerHTML = "Keranjang masih kosong.";
-    }
-
-    let total = 0;
-
-    keranjang.forEach((item,i)=>{
-
-        let subtotal =
-        (item.harga+item.tambahan)*item.jumlah;
-
-        total += subtotal;
-
-        box.innerHTML += `
-        <div class="cart-item">
-
-            <b>${item.nama}</b><br>
-
-            Jumlah: ${item.jumlah}<br>
-
-            Topping: ${item.topping.join(", ") || "-"}<br>
-
-            Subtotal: ${rupiah(subtotal)}<br>
-
-            <button onclick="hapus(${i})">
-            Hapus
-            </button>
-
-        </div>
-        `;
-    });
-
-    document.getElementById("total").innerText =
-    rupiah(total);
-}
-
-function hapus(i) {
-    keranjang.splice(i,1);
-    tampilkanKeranjang();
-}
-
-function checkout() {
-
-    let nama = document.getElementById("nama").value.trim();
-    let alamat = document.getElementById("alamat").value.trim();
-
-    if(nama==="") {
-        alert("Silakan masukkan nama.");
-        return;
-    }
-
-    if(keranjang.length===0) {
-        alert("Keranjang masih kosong.");
-        return;
-    }
-
-    let total = 0;
-
-    let pesan = "Halo BananaCys! Saya ingin memesan:\n\n";
-    pesan += "Nama: "+nama+"\n";
-    pesan += "Alamat: "+(alamat || "Belum diisi")+"\n\n";
-
-    keranjang.forEach((item,i)=>{
-
-        let subtotal =
-        (item.harga+item.tambahan)*item.jumlah;
-
-        total += subtotal;
-
-        pesan += (i+1)+". "+item.nama+"\n";
-        pesan += "Jumlah: "+item.jumlah+"\n";
-        pesan += "Harga: "+rupiah(item.harga)+"\n";
-        pesan += "Topping: "+(item.topping.join(", ") || "-")+"\n";
-        pesan += "Subtotal: "+rupiah(subtotal)+"\n\n";
-
-    });
-
-    pesan += "TOTAL: "+rupiah(total);
-    pesan += "\n\nMohon konfirmasi pesanan saya. Terima kasih!";
-
-    const nomor = "6283847393287";
-
-    window.open(
-        "https://wa.me/"+nomor+
-        "?text="+encodeURIComponent(pesan),
-        "_blank"
-    );
-}
-
-</script>
 
 </body>
 </html>
