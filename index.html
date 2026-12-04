@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BananaCys - Pisang Crispy Lumer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf0;
+    color: #402b18;
+}
+
+header {
+    background: #713f18;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ffd36a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ffe5a3, #fff5db);
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #713f18;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #713f18;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #a65e20;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.judul {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #713f18;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+}
+
+.card p {
+    padding: 0 15px;
+    margin-bottom: 15px;
+}
+
+.order {
+    background: #ffedc5;
+}
+
+.order-box {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0 18px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 15px;
+}
+
+label {
+    font-weight: 600;
+}
+
+.order button {
+    width: 100%;
+    font-size: 16px;
+}
+
+.about {
+    text-align: center;
+    line-height: 1.8;
+}
+
+.social {
+    text-align: center;
+    background: #713f18;
+    color: white;
+}
+
+.social a {
+    color: #ffd36a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background: #43250e;
+    color: white;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍌 BananaCys</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">Tentang</a>
+        <a href="#order">Order</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div>
+        <h1>BananaCys 🍌</h1>
+        <p>
+            Pisang Crispy Lumer<br>
+            Renyah di luar, lumer di dalam!
+        </p>
+
+        <a href="#menu" class="btn">Lihat Menu</a>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2 class="judul">Menu Favorit Kami</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600"
+                 alt="Pisang crispy">
+            <h3>Pisang Crispy Original</h3>
+            <p>Pisang crispy dengan rasa manis dan renyah.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?w=600"
+                 alt="Cokelat">
+            <h3>Pisang Cokelat Lumer</h3>
+            <p>Perpaduan pisang crispy dengan cokelat lumer.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=600"
+                 alt="Dessert manis">
+            <h3>Pisang Topping Keju</h3>
+            <p>Lelehan rasa manis dengan tambahan keju.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2 class="judul">Tentang BananaCys</h2>
+
+    <p>
+        BananaCys merupakan usaha kuliner yang menghadirkan
+        pisang crispy dengan cita rasa lezat dan topping yang
+        menggugah selera. Kami mengutamakan kualitas bahan,
+        rasa, dan kepuasan pelanggan.
+    </p>
+</section>
+
+<!-- ORDER -->
+<section class="order" id="order">
+    <h2 class="judul">Pesan Sekarang!</h2>
+
+    <div class="order-box">
+
+        <form id="orderForm">
+
+            <label>Nama Pelanggan</label>
+            <input type="text" id="nama"
+                   placeholder="Masukkan nama Anda" required>
+
+            <label>Pilih Menu</label>
+            <select id="produk" required>
+                <option value="">-- Pilih Menu --</option>
+                <option value="Pisang Crispy Original">
+                    Pisang Crispy Original
+                </option>
+                <option value="Pisang Cokelat Lumer">
+                    Pisang Cokelat Lumer
+                </option>
+                <option value="Pisang Topping Keju">
+                    Pisang Topping Keju
+                </option>
+            </select>
+
+            <label>Jumlah Pesanan</label>
+            <input type="number" id="jumlah"
+                   min="1" placeholder="Masukkan jumlah" required>
+
+            <label>Catatan Pesanan</label>
+            <textarea id="catatan"
+                      placeholder="Contoh: topping tambahan"></textarea>
+
+            <button type="submit" class="btn">
+                🍃 Pesan Melalui WhatsApp
+            </button>
+
+        </form>
+    </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section class="social">
+    <h2>Ikuti Instagram Kami!</h2>
+    <p>Jangan lupa follow untuk melihat produk terbaru.</p>
+
+    <br>
+
+    <a href="https://www.instagram.com/bananacys_/"
+       target="_blank">
+       📸 Instagram @bananacys_
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 BananaCys | Pisang Crispy Lumer</p>
+    <p>Renyah, Manis, dan Bikin Ketagihan!</p>
+</footer>
+
+<script>
+const nomorWhatsApp = "6283847393287";
+
+document.getElementById("orderForm").addEventListener("submit",
+function(event) {
+
+    event.preventDefault();
+
+    const nama = document.getElementById("nama").value;
+    const produk = document.getElementById("produk").value;
+    const jumlah = document.getElementById("jumlah").value;
+    const catatan = document.getElementById("catatan").value;
+
+    const pesan =
+`Halo BananaCys! Saya ingin memesan:
+
+Nama: ${nama}
+Menu: ${produk}
+Jumlah: ${jumlah}
+Catatan: ${catatan || "-"}
+
+Mohon informasi harga dan total pembayarannya.
+Terima kasih!`;
+
+    const linkWhatsApp =
+    "https://wa.me/" + nomorWhatsApp +
+    "?text=" + encodeURIComponent(pesan);
+
+    window.open(linkWhatsApp, "_blank");
+
+});
+</script>
+
+</body>
+</html>
